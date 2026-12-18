@@ -16,11 +16,11 @@
 
 % Blanks on the first page:
 % 1. The blank for the ADVANCE Center in the title
-\newcommand{\advancemastercentername}{ {{- mou.center.name -}} }
+\newcommand{\advancemastercentername}{ {{- mou.center.name|latex_escape -}} }
 % 2. The blank for the Sponsoring Organization name at the beginning of the agreement
 \newcommand{\sponsoringorgname}{ {{- mou.center.sponsor -}} }
 % 3. The blank for the ADVANCE Local Center name at the beginning of the agreement
-\newcommand{\advancelocalcentername}{ {{- mou.center.name -}} }
+\newcommand{\advancelocalcentername}{ {{- mou.center.name|latex_escape -}} }
 
 % Dates on the final page (Revision Procedures section):
 \newcommand{\agreementstartdate}{ {{- mou.start_date -}} }
